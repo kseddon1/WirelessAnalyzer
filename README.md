@@ -302,3 +302,7 @@ tests/          python3 -m unittest discover -s tests -t .
   action frames; those show as "n/a".
 * MU-MIMO/OFDMA (HE-MU) PPDUs are counted, but per-user rates come from the
   radiotap HE field only when the driver provides it.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Kirk Seddon.

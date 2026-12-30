@@ -200,6 +200,7 @@ class ChannelHopper(threading.Thread):
             try:
                 self._iw("set", "freq", str(freq), str(width), str(center_freq))
                 self.current = (band, channel)
+                self.failures.pop((band, channel), None)  # success clears the strike
                 return True
             except (OSError, subprocess.TimeoutExpired) as e:
                 log.warning("%s: %d MHz tune on ch%s failed (%s); using 20 MHz",
@@ -207,6 +208,7 @@ class ChannelHopper(threading.Thread):
         try:
             self._iw("set", "freq", str(freq))
             self.current = (band, channel)
+            self.failures.pop((band, channel), None)  # success clears the strike
             return True
         except (OSError, subprocess.TimeoutExpired) as e:
             n = self.failures.get((band, channel), 0) + 1
@@ -236,13 +238,19 @@ class ChannelHopper(threading.Thread):
                 usable = [c for c in self.channels
                           if self.failures.get(c[:2], 0) < 3]
                 if not usable:
-                    log.error("%s: no tunable channels left", self.iface)
-                    self._wake.wait(5)
+                    log.error("%s: no tunable channels left; retrying in 30 s",
+                              self.iface)
+                    self._wake.wait(30)
                     self._wake.clear()
+                    self.failures.clear()  # self-heal: fresh strike budget
                     continue
                 band, ch, _w = usable[idx % len(usable)]
                 idx += 1
                 if not self.tune(band, ch):
+                    # Back off on failure: a transient window (interface busy /
+                    # down) must not burn the 3-strike budget in a tight loop.
+                    self._wake.wait(1.0)
+                    self._wake.clear()
                     continue
                 self._wake.wait(self.dwell)
             else:

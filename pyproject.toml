@@ -7,6 +7,9 @@ name = "wlanscope"
 version = "0.1.0"
 description = "802.11 WLAN discovery, analysis and event sensor (curses UI or headless)"
 requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Kirk Seddon" }]
+classifiers = ["License :: OSI Approved :: MIT License"]
 dependencies = []
 
 [project.scripts]
