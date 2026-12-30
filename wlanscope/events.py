@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Structured events and output sinks for automation.
 
 Every event is a flat JSON object. The keys `alert`, `ssid`, `bssid` and

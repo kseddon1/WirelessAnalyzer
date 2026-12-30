@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Interactive curses interface.
 
 Drill-down: WLANs (SSIDs) -> BSSIDs of an SSID -> BSS detail with its

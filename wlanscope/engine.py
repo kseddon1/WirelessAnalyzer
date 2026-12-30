@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """State engine: consumes parsed frames, maintains BSS/client state, ticks
 statistics once per second and runs the detectors."""
 

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """IEEE 802.11 MAC frame, information element, RSN and EAPOL parsing."""
 
 import struct

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Configuration: defaults, TOML loading and detection thresholds."""
 
 import dataclasses

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Synthetic 802.11 frame builder and demo scenario generator.
 
 Used by the unit tests, and handy for trying the UI without radios:

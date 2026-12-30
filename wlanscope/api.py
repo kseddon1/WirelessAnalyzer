@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Small read-mostly HTTP/JSON API so automation (or an aggregator for a
 sensor cluster) can query live state.
 

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """In-memory model of observed BSSs, clients and their statistics."""
 
 from collections import deque

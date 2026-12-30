@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Tests for the observation model (wlanscope.observations).
 
 Deterministic: every observation carries an explicit timestamp, so windowed

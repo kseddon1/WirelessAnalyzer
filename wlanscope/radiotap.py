@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Radiotap header parser (https://www.radiotap.org).
 
 Handles extended presence bitmaps, radiotap/vendor namespaces, per-chain

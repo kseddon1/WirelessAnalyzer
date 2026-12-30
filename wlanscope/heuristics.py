@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Explainable heuristics layer: observations -> diagnoses.
 
 Turns the raw OBS_* observations produced by the engine (see observations.py)

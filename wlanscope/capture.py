@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Frame sources: live monitor-mode interfaces and pcap/pcapng files."""
 
 import logging

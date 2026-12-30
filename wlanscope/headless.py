@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Headless sensor loop: ticks the engine, emits heartbeats, writes the
 state file, and stops on signal, --duration, or end of a pcap."""
 

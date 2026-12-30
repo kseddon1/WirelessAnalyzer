@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 from scapy.all import *
 from threading import Thread
 import pandas

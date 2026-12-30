@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Channel/frequency helpers, PHY rate math and the channel hopper."""
 
 import logging

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """MAC vendor (OUI) lookup.
 
 Loads the Wireshark `manuf` file or the IEEE `oui.txt` when present on the

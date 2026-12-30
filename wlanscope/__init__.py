@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """wlanscope - 802.11 WLAN discovery, analysis and event sensor.
 
 Runs interactively (curses) for analysts, or headless as a sensor that emits

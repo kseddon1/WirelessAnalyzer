@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Channel control utility for monitor-mode wireless interfaces.
 
 Sets or hops channels on a monitor interface using the same channel parsing

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Observation model: raw, categorized facts seen on the 802.11 wire.
 
 Observations are OBSERVATIONS, not diagnoses. Each one records a single

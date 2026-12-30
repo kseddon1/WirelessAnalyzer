@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Channel hopping utility for monitor-mode wireless interfaces.
 
 Cycles a monitor interface through a list of channels using `iw`, dwelling on

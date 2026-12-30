@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Detectors: AP alerts, evil-twin scoring and per-client status.
 
 Runs once per engine tick with the engine lock held. Alerts are stateful:

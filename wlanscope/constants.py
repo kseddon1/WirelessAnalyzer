@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """802.11 protocol constants and human readable code tables."""
 
 # Frame types
